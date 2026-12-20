@@ -5,149 +5,187 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Forest Nature Website</title>
+    <title>MediCare - Hospital & Doctors</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container">
-        <a class="navbar-brand" href="#">FOREST</a>
+    <!-- Navbar -->
+    <header>
+        <h1 class="logo">MediCare+</h1>
 
-        <button class="navbar-toggler" data-bs-toggle="collapse"
-        data-bs-target="#navbarMenu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#services">Services</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-        <div class="collapse navbar-collapse" id="navbarMenu">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>WELCOME TO MEDICARE</h3>
+            <h1>Your Health Is Our Priority</h1>
 
-<!-- Hero Section -->
-<section id="home" class="hero">
-    <div class="container text-center">
-        <h1>Discover The Beauty Of Nature</h1>
-        <p>Explore the beautiful world of forests.</p>
-        <a href="#about" class="btn btn-success">Explore More</a>
-    </div>
-</section>
-
-<!-- About Section -->
-<section id="about" class="container py-5">
-    <div class="row align-items-center">
-        <div class="col-md-6">
-            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
-            class="img-fluid rounded" alt="Beautiful forest">
-        </div>
-
-        <div class="col-md-6">
-            <h2>About Forest</h2>
             <p>
-                Forests are an important part of our planet.
-                They provide oxygen, protect wildlife and
-                maintain environmental balance.
+                Quality healthcare, experienced doctors
+                and compassionate care for everyone.
             </p>
-            <button class="btn btn-success" id="readMore">
-                Read More
+
+            <a href="#appointment" class="btn">
+                Book Appointment
+            </a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h1 class="heading">About Our Hospital</h1>
+
+        <div class="about-content">
+            <p>
+                MediCare is a demonstration healthcare website
+                designed to showcase hospital services,
+                doctor profiles and appointment booking.
+
+                Our goal is to make healthcare information
+                simple and accessible.
+            </p>
+        </div>
+    </section>
+
+    <!-- Doctors -->
+    <section id="doctors">
+        <h1 class="heading">Our Doctors</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d"
+                     alt="Doctor profile">
+
+                <h2>Dr. Ahmed</h2>
+                <p>Cardiologist</p>
+                <p>Heart Health</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2"
+                     alt="Doctor profile">
+
+                <h2>Dr. Sarah</h2>
+                <p>Dermatologist</p>
+                <p>Skin Care</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d"
+                     alt="Doctor profile">
+
+                <h2>Dr. Ali</h2>
+                <p>Pediatrician</p>
+                <p>Child Healthcare</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h1 class="heading">Our Services</h1>
+
+        <div class="cards">
+
+            <div class="service-card">
+                <h2>❤️ Cardiology</h2>
+                <p>Heart health information and care.</p>
+            </div>
+
+            <div class="service-card">
+                <h2>🩺 General Checkup</h2>
+                <p>General health consultation services.</p>
+            </div>
+
+            <div class="service-card">
+                <h2>👶 Pediatrics</h2>
+                <p>Healthcare information for children.</p>
+            </div>
+
+            <div class="service-card">
+                <h2>💊 Pharmacy</h2>
+                <p>Pharmacy and medicine information.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="appointment">
+
+        <h1 class="heading">Book An Appointment</h1>
+
+        <form id="appointmentForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Your Full Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Your Email"
+                   required>
+
+            <input type="tel"
+                   id="phone"
+                   placeholder="Phone Number"
+                   required>
+
+            <select id="doctor" required>
+                <option value="">Select Doctor</option>
+                <option value="Dr. Ahmed">Dr. Ahmed - Cardiologist</option>
+                <option value="Dr. Sarah">Dr. Sarah - Dermatologist</option>
+                <option value="Dr. Ali">Dr. Ali - Pediatrician</option>
+            </select>
+
+            <input type="date"
+                   id="date"
+                   required>
+
+            <button type="submit" class="btn">
+                Submit Appointment
             </button>
-            <p id="moreText" class="mt-3">
-                Forests also help protect biodiversity and
-                support the natural environment.
-            </p>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h1 class="heading">Contact Us</h1>
+
+        <div class="contact-box">
+            <p>Email: info@medicare.example</p>
+            <p>Phone: +92 300 0000000</p>
+            <p>Location: Karachi, Pakistan</p>
         </div>
-    </div>
-</section>
 
-<!-- Gallery Section -->
-<section id="gallery" class="bg-light py-5">
-    <div class="container">
-        <h2 class="text-center mb-4">Forest Gallery</h2>
+    </section>
 
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
-                    class="card-img-top" alt="Forest trees">
-                    <div class="card-body">
-                        <h5>Green Forest</h5>
-                        <p>Beautiful green trees and nature.</p>
-                    </div>
-                </div>
-            </div>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MediCare. Student Demonstration Project.</p>
+    </footer>
 
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027"
-                    class="card-img-top" alt="Wildlife">
-                    <div class="card-body">
-                        <h5>Wildlife</h5>
-                        <p>Discover beautiful wildlife.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-4">
-                <div class="card">
-                    <img src="https://images.unsplash.com/photo-1511497584788-876760111969"
-                    class="card-img-top" alt="Nature">
-                    <div class="card-body">
-                        <h5>Nature Beauty</h5>
-                        <p>Enjoy the peaceful environment.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Contact Section -->
-<section id="contact" class="container py-5">
-    <h2 class="text-center mb-4">Contact Us</h2>
-
-    <form id="contactForm">
-        <input type="text" id="name" class="form-control mb-3"
-        placeholder="Your Name" required>
-
-        <input type="email" id="email" class="form-control mb-3"
-        placeholder="Your Email" required>
-
-        <textarea id="message" class="form-control mb-3"
-        placeholder="Your Message" required></textarea>
-
-        <button type="submit" class="btn btn-success">
-            Send Message
-        </button>
-    </form>
-
-    <p id="result" class="mt-3"></p>
-</section>
-
-<!-- Footer -->
-<footer class="bg-dark text-white text-center p-4">
-    <p>© 2026 Forest Nature Website | All Rights Reserved</p>
-</footer>
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
-<!-- Custom JavaScript -->
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
