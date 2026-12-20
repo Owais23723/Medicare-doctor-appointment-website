@@ -4,178 +4,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Forest World - Explore forests, wildlife and nature conservation.">
-    <title>Forest World | Home</title>
 
+    <title>Forest Nature Website</title>
+
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="home">
+<body>
 
-<div id="site-header"></div>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">FOREST</a>
 
-<main>
-    <!-- HERO -->
-    <section class="hero-section">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="hero-tag">WELCOME TO FOREST WORLD</span>
-            <h1>Discover The Beauty<br>Of <span>Nature</span></h1>
-            <p>Explore amazing forests, discover wildlife and join us in protecting our beautiful planet.</p>
-            <a href="about.html" class="btn btn-forest me-2">Explore More <i class="bi bi-arrow-right"></i></a>
-            <a href="gallery.html" class="btn btn-outline-light">View Gallery</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
         </div>
-        <div class="hero-bottom">
-            <span><i class="bi bi-geo-alt"></i> Explore the natural world</span>
-            <span>01 / 08</span>
-        </div>
-    </section>
+    </div>
+</nav>
 
-    <!-- INTRO -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <img class="intro-image" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Beautiful forest">
-                </div>
-                <div class="col-lg-6">
-                    <span class="section-label">ABOUT OUR WORLD</span>
-                    <h2 class="section-title">Nature Is Our Greatest <span>Treasure</span></h2>
-                    <p class="text-muted">Forests are essential to life on Earth. They support wildlife, protect biodiversity and contribute to a healthy environment.</p>
-                    <p class="text-muted">Forest World is a nature discovery platform where you can explore forests, learn about wildlife and understand why conservation matters.</p>
-                    <a href="about.html" class="btn btn-forest mt-3">Discover Our Mission</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1>Discover The Beauty Of Nature</h1>
+        <p>Explore the beautiful world of forests.</p>
+        <a href="#about" class="btn btn-success">Explore More</a>
+    </div>
+</section>
 
-    <!-- STATISTICS -->
-    <section class="stats-section section-padding">
-        <div class="container">
-            <div class="row text-center g-4">
-                <div class="col-6 col-lg-3">
-                    <h2 class="counter" data-target="4000">0</h2>
-                    <p>Million Hectares of Forest</p>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <h2 class="counter" data-target="80">0</h2>
-                    <p>% of Terrestrial Biodiversity</p>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <h2 class="counter" data-target="100">0</h2>
-                    <p>% Nature Matters</p>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <h2 class="counter" data-target="365">0</h2>
-                    <p>Days to Protect Nature</p>
-                </div>
-            </div>
-            <small class="stats-note">Illustrative website counters, not live conservation statistics.</small>
+<!-- About Section -->
+<section id="about" class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+            class="img-fluid rounded" alt="Beautiful forest">
         </div>
-    </section>
 
-    <!-- FOREST TYPES -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="section-heading text-center">
-                <span class="section-label">EXPLORE NATURE</span>
-                <h2 class="section-title">Discover Forest <span>Types</span></h2>
-                <p>Explore the different ecosystems found around our planet.</p>
-            </div>
-            <div class="row g-4 mt-3">
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700" alt="Tropical forest">
-                        <div class="nature-card-body">
-                            <h4>Tropical Forest</h4>
-                            <p>Warm, diverse ecosystems with rich plant and animal life.</p>
-                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
-                        </div>
+        <div class="col-md-6">
+            <h2>About Forest</h2>
+            <p>
+                Forests are an important part of our planet.
+                They provide oxygen, protect wildlife and
+                maintain environmental balance.
+            </p>
+            <button class="btn btn-success" id="readMore">
+                Read More
+            </button>
+            <p id="moreText" class="mt-3">
+                Forests also help protect biodiversity and
+                support the natural environment.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Forest Gallery</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+                    class="card-img-top" alt="Forest trees">
+                    <div class="card-body">
+                        <h5>Green Forest</h5>
+                        <p>Beautiful green trees and nature.</p>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=700" alt="Green woodland">
-                        <div class="nature-card-body">
-                            <h4>Temperate Forest</h4>
-                            <p>Woodlands with seasonal changes and varied vegetation.</p>
-                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
-                        </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027"
+                    class="card-img-top" alt="Wildlife">
+                    <div class="card-body">
+                        <h5>Wildlife</h5>
+                        <p>Discover beautiful wildlife.</p>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=700" alt="Nature landscape">
-                        <div class="nature-card-body">
-                            <h4>Boreal Forest</h4>
-                            <p>Cold-climate forests dominated by coniferous trees.</p>
-                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
-                        </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1511497584788-876760111969"
+                    class="card-img-top" alt="Nature">
+                    <div class="card-body">
+                        <h5>Nature Beauty</h5>
+                        <p>Enjoy the peaceful environment.</p>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- WILDLIFE BANNER -->
-    <section class="wildlife-banner">
-        <div class="container">
-            <span class="section-label text-white">PROTECT WILDLIFE</span>
-            <h2>Every Living Creature<br>Deserves A <span>Future</span></h2>
-            <p>Learn about wildlife and the importance of protecting natural habitats.</p>
-            <a href="wildlife.html" class="btn btn-forest">Discover Wildlife</a>
-        </div>
-    </section>
+<!-- Contact Section -->
+<section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
 
-    <!-- BLOG -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="section-heading text-center">
-                <span class="section-label">LATEST STORIES</span>
-                <h2 class="section-title">Explore Our <span>Articles</span></h2>
-            </div>
-            <div class="row g-4 mt-3">
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=700" alt="Wildlife">
-                        <div class="nature-card-body">
-                            <small>WILDLIFE</small>
-                            <h4>Why Wildlife Conservation Matters</h4>
-                            <a href="blog.html">Read More →</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Forest">
-                        <div class="nature-card-body">
-                            <small>FORESTS</small>
-                            <h4>The Importance of Forest Ecosystems</h4>
-                            <a href="blog.html">Read More →</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="nature-card">
-                        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Sunrise">
-                        <div class="nature-card-body">
-                            <small>ENVIRONMENT</small>
-                            <h4>Small Actions for a Greener Planet</h4>
-                            <a href="blog.html">Read More →</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</main>
+    <form id="contactForm">
+        <input type="text" id="name" class="form-control mb-3"
+        placeholder="Your Name" required>
 
-<div id="site-footer"></div>
+        <input type="email" id="email" class="form-control mb-3"
+        placeholder="Your Email" required>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <textarea id="message" class="form-control mb-3"
+        placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn btn-success">
+            Send Message
+        </button>
+    </form>
+
+    <p id="result" class="mt-3"></p>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-4">
+    <p>© 2026 Forest Nature Website | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/script.js"></script>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+
 </body>
 </html>
