@@ -1,44 +1,46 @@
 
-const appointmentForm = document.getElementById("appointmentForm");
+// Read More Button
 
-const message = document.getElementById("message");
+document.getElementById("readMore").addEventListener("click", function() {
 
-const dateInput = document.getElementById("date");
+    let text = document.getElementById("moreText");
 
-// Disable past dates
-const today = new Date();
+    if (text.style.display === "block") {
+        text.style.display = "none";
+        this.innerText = "Read More";
+    } else {
+        text.style.display = "block";
+        this.innerText = "Read Less";
+    }
 
-const year = today.getFullYear();
-const month = String(today.getMonth() + 1).padStart(2, "0");
-const day = String(today.getDate()).padStart(2, "0");
+});
 
-dateInput.min = `${year}-${month}-${day}`;
 
-// Appointment Form
-appointmentForm.addEventListener("submit", function(event) {
+// Contact Form
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    const name = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const doctor = document.getElementById("doctor").value;
-    const date = dateInput.value;
+    let name = document.getElementById("name").value;
 
-    if (!name || !email || !phone || !doctor || !date) {
-        message.textContent = "Please fill all fields.";
-        return;
-    }
+    document.getElementById("result").innerText =
+        "Thank you " + name + "! Your message has been received.";
 
-    if (date < dateInput.min) {
-        message.textContent = "Please select a valid future date.";
-        return;
-    }
+    this.reset();
 
-    message.textContent =
-        "Thank you, " + name +
-        "! Your demo appointment request has been submitted.";
+});
 
-    appointmentForm.reset();
+// jQuery Animation
+
+$(document).ready(function() {
+
+    $("#readMore").click(function() {
+        $("#moreText").slideToggle(500);
+    });
+
+    $(".navbar-brand").click(function() {
+        alert("Welcome to Forest Nature Website!");
+    });
 
 });

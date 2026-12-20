@@ -5,166 +5,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>BMW Motors | Luxury Cars</title>
+    <title>Forest Nature Website</title>
 
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navbar -->
-    <header>
-        <h1 class="logo">BMW</h1>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">FOREST</a>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#cars">Our Cars</a>
-            <a href="#features">Features</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+        <button class="navbar-toggler" data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-    <!-- Home -->
-    <section id="home" class="hero">
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
 
-        <div class="hero-content">
-            <h3>THE ULTIMATE DRIVING MACHINE</h3>
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1>Discover The Beauty Of Nature</h1>
+        <p>Explore the beautiful world of forests.</p>
+        <a href="#about" class="btn btn-success">Explore More</a>
+    </div>
+</section>
 
-            <h1>BMW M4</h1>
+<!-- About Section -->
+<section id="about" class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+            class="img-fluid rounded" alt="Beautiful forest">
+        </div>
 
+        <div class="col-md-6">
+            <h2>About Forest</h2>
             <p>
-                Experience luxury, performance and innovation.
-                Discover the power of BMW engineering.
+                Forests are an important part of our planet.
+                They provide oxygen, protect wildlife and
+                maintain environmental balance.
             </p>
-
-            <a href="#cars" class="btn">Explore Cars</a>
+            <button class="btn btn-success" id="readMore">
+                Read More
+            </button>
+            <p id="moreText" class="mt-3">
+                Forests also help protect biodiversity and
+                support the natural environment.
+            </p>
         </div>
+    </div>
+</section>
 
-    </section>
+<!-- Gallery Section -->
+<section id="gallery" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Forest Gallery</h2>
 
-    <!-- About -->
-    <section id="about">
-
-        <h1 class="heading">About BMW</h1>
-
-        <p class="about-text">
-            BMW is a German luxury automobile brand.
-            It is known for premium design, innovative
-            technology, comfort and outstanding performance.
-
-            BMW creates vehicles for people who love
-            quality and driving experiences.
-        </p>
-
-    </section>
-
-    <!-- Cars -->
-    <section id="cars">
-
-        <h1 class="heading">Our BMW Cars</h1>
-
-        <div class="car-container">
-
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
-                     alt="BMW sports car">
-
-                <h2>BMW M4</h2>
-                <p>Powerful performance and sporty design.</p>
-                <a href="#contact" class="btn">Learn More</a>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+                    class="card-img-top" alt="Forest trees">
+                    <div class="card-body">
+                        <h5>Green Forest</h5>
+                        <p>Beautiful green trees and nature.</p>
+                    </div>
+                </div>
             </div>
 
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d"
-                     alt="Luxury sports car">
-
-                <h2>BMW Sports Series</h2>
-                <p>Modern design with exciting performance.</p>
-                <a href="#contact" class="btn">Learn More</a>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027"
+                    class="card-img-top" alt="Wildlife">
+                    <div class="card-body">
+                        <h5>Wildlife</h5>
+                        <p>Discover beautiful wildlife.</p>
+                    </div>
+                </div>
             </div>
 
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
-                     alt="Luxury car">
-
-                <h2>BMW Luxury</h2>
-                <p>Comfort, elegance and premium experience.</p>
-                <a href="#contact" class="btn">Learn More</a>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1511497584788-876760111969"
+                    class="card-img-top" alt="Nature">
+                    <div class="card-body">
+                        <h5>Nature Beauty</h5>
+                        <p>Enjoy the peaceful environment.</p>
+                    </div>
+                </div>
             </div>
-
         </div>
+    </div>
+</section>
 
-    </section>
+<!-- Contact Section -->
+<section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
 
-    <!-- Features -->
-    <section id="features">
+    <form id="contactForm">
+        <input type="text" id="name" class="form-control mb-3"
+        placeholder="Your Name" required>
 
-        <h1 class="heading">Why Choose BMW?</h1>
+        <input type="email" id="email" class="form-control mb-3"
+        placeholder="Your Email" required>
 
-        <div class="feature-container">
+        <textarea id="message" class="form-control mb-3"
+        placeholder="Your Message" required></textarea>
 
-            <div class="feature">
-                <h2>Performance</h2>
-                <p>Powerful engines and advanced driving technology.</p>
-            </div>
+        <button type="submit" class="btn btn-success">
+            Send Message
+        </button>
+    </form>
 
-            <div class="feature">
-                <h2>Luxury</h2>
-                <p>Premium interiors and comfortable seating.</p>
-            </div>
+    <p id="result" class="mt-3"></p>
+</section>
 
-            <div class="feature">
-                <h2>Technology</h2>
-                <p>Modern features and intelligent systems.</p>
-            </div>
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-4">
+    <p>© 2026 Forest Nature Website | All Rights Reserved</p>
+</footer>
 
-        </div>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    </section>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-    <!-- Gallery -->
-    <section id="gallery">
-
-        <h1 class="heading">BMW Gallery</h1>
-
-        <div class="gallery-container">
-
-            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
-                 alt="BMW gallery car">
-
-            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d"
-                 alt="Sports car">
-
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
-                 alt="Luxury car">
-
-        </div>
-
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-
-        <h1 class="heading">Contact Us</h1>
-
-        <div class="contact-box">
-
-            <p>Email: info@example.com</p>
-            <p>Location: Karachi, Pakistan</p>
-            <p>Website: BMW Motors Concept</p>
-
-            <a href="#home" class="btn">Back to Top</a>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 BMW Motors Concept. Student Project.</p>
-    </footer>
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
 
 </body>
 </html>
