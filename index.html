@@ -4,167 +4,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Forest World - Explore forests, wildlife and nature conservation.">
+    <title>Forest World | Home</title>
 
-    <title>BMW Motors | Luxury Cars</title>
-
-    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
+<body data-page="home">
 
-<body>
+<div id="site-header"></div>
 
-    <!-- Navbar -->
-    <header>
-        <h1 class="logo">BMW</h1>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#cars">Our Cars</a>
-            <a href="#features">Features</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Home -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-            <h3>THE ULTIMATE DRIVING MACHINE</h3>
-
-            <h1>BMW M4</h1>
-
-            <p>
-                Experience luxury, performance and innovation.
-                Discover the power of BMW engineering.
-            </p>
-
-            <a href="#cars" class="btn">Explore Cars</a>
+<main>
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-tag">WELCOME TO FOREST WORLD</span>
+            <h1>Discover The Beauty<br>Of <span>Nature</span></h1>
+            <p>Explore amazing forests, discover wildlife and join us in protecting our beautiful planet.</p>
+            <a href="about.html" class="btn btn-forest me-2">Explore More <i class="bi bi-arrow-right"></i></a>
+            <a href="gallery.html" class="btn btn-outline-light">View Gallery</a>
         </div>
-
-    </section>
-
-    <!-- About -->
-    <section id="about">
-
-        <h1 class="heading">About BMW</h1>
-
-        <p class="about-text">
-            BMW is a German luxury automobile brand.
-            It is known for premium design, innovative
-            technology, comfort and outstanding performance.
-
-            BMW creates vehicles for people who love
-            quality and driving experiences.
-        </p>
-
-    </section>
-
-    <!-- Cars -->
-    <section id="cars">
-
-        <h1 class="heading">Our BMW Cars</h1>
-
-        <div class="car-container">
-
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
-                     alt="BMW sports car">
-
-                <h2>BMW M4</h2>
-                <p>Powerful performance and sporty design.</p>
-                <a href="#contact" class="btn">Learn More</a>
-            </div>
-
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d"
-                     alt="Luxury sports car">
-
-                <h2>BMW Sports Series</h2>
-                <p>Modern design with exciting performance.</p>
-                <a href="#contact" class="btn">Learn More</a>
-            </div>
-
-            <div class="car-card">
-                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
-                     alt="Luxury car">
-
-                <h2>BMW Luxury</h2>
-                <p>Comfort, elegance and premium experience.</p>
-                <a href="#contact" class="btn">Learn More</a>
-            </div>
-
+        <div class="hero-bottom">
+            <span><i class="bi bi-geo-alt"></i> Explore the natural world</span>
+            <span>01 / 08</span>
         </div>
-
     </section>
 
-    <!-- Features -->
-    <section id="features">
-
-        <h1 class="heading">Why Choose BMW?</h1>
-
-        <div class="feature-container">
-
-            <div class="feature">
-                <h2>Performance</h2>
-                <p>Powerful engines and advanced driving technology.</p>
+    <!-- INTRO -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img class="intro-image" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Beautiful forest">
+                </div>
+                <div class="col-lg-6">
+                    <span class="section-label">ABOUT OUR WORLD</span>
+                    <h2 class="section-title">Nature Is Our Greatest <span>Treasure</span></h2>
+                    <p class="text-muted">Forests are essential to life on Earth. They support wildlife, protect biodiversity and contribute to a healthy environment.</p>
+                    <p class="text-muted">Forest World is a nature discovery platform where you can explore forests, learn about wildlife and understand why conservation matters.</p>
+                    <a href="about.html" class="btn btn-forest mt-3">Discover Our Mission</a>
+                </div>
             </div>
+        </div>
+    </section>
 
-            <div class="feature">
-                <h2>Luxury</h2>
-                <p>Premium interiors and comfortable seating.</p>
+    <!-- STATISTICS -->
+    <section class="stats-section section-padding">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-lg-3">
+                    <h2 class="counter" data-target="4000">0</h2>
+                    <p>Million Hectares of Forest</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h2 class="counter" data-target="80">0</h2>
+                    <p>% of Terrestrial Biodiversity</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h2 class="counter" data-target="100">0</h2>
+                    <p>% Nature Matters</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h2 class="counter" data-target="365">0</h2>
+                    <p>Days to Protect Nature</p>
+                </div>
             </div>
+            <small class="stats-note">Illustrative website counters, not live conservation statistics.</small>
+        </div>
+    </section>
 
-            <div class="feature">
-                <h2>Technology</h2>
-                <p>Modern features and intelligent systems.</p>
+    <!-- FOREST TYPES -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="section-label">EXPLORE NATURE</span>
+                <h2 class="section-title">Discover Forest <span>Types</span></h2>
+                <p>Explore the different ecosystems found around our planet.</p>
             </div>
-
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700" alt="Tropical forest">
+                        <div class="nature-card-body">
+                            <h4>Tropical Forest</h4>
+                            <p>Warm, diverse ecosystems with rich plant and animal life.</p>
+                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=700" alt="Green woodland">
+                        <div class="nature-card-body">
+                            <h4>Temperate Forest</h4>
+                            <p>Woodlands with seasonal changes and varied vegetation.</p>
+                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=700" alt="Nature landscape">
+                        <div class="nature-card-body">
+                            <h4>Boreal Forest</h4>
+                            <p>Cold-climate forests dominated by coniferous trees.</p>
+                            <a href="forests.html">Explore <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-
     </section>
 
-    <!-- Gallery -->
-    <section id="gallery">
-
-        <h1 class="heading">BMW Gallery</h1>
-
-        <div class="gallery-container">
-
-            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
-                 alt="BMW gallery car">
-
-            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d"
-                 alt="Sports car">
-
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
-                 alt="Luxury car">
-
+    <!-- WILDLIFE BANNER -->
+    <section class="wildlife-banner">
+        <div class="container">
+            <span class="section-label text-white">PROTECT WILDLIFE</span>
+            <h2>Every Living Creature<br>Deserves A <span>Future</span></h2>
+            <p>Learn about wildlife and the importance of protecting natural habitats.</p>
+            <a href="wildlife.html" class="btn btn-forest">Discover Wildlife</a>
         </div>
-
     </section>
 
-    <!-- Contact -->
-    <section id="contact">
-
-        <h1 class="heading">Contact Us</h1>
-
-        <div class="contact-box">
-
-            <p>Email: info@example.com</p>
-            <p>Location: Karachi, Pakistan</p>
-            <p>Website: BMW Motors Concept</p>
-
-            <a href="#home" class="btn">Back to Top</a>
-
+    <!-- BLOG -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="section-label">LATEST STORIES</span>
+                <h2 class="section-title">Explore Our <span>Articles</span></h2>
+            </div>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=700" alt="Wildlife">
+                        <div class="nature-card-body">
+                            <small>WILDLIFE</small>
+                            <h4>Why Wildlife Conservation Matters</h4>
+                            <a href="blog.html">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Forest">
+                        <div class="nature-card-body">
+                            <small>FORESTS</small>
+                            <h4>The Importance of Forest Ecosystems</h4>
+                            <a href="blog.html">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="nature-card">
+                        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Sunrise">
+                        <div class="nature-card-body">
+                            <small>ENVIRONMENT</small>
+                            <h4>Small Actions for a Greener Planet</h4>
+                            <a href="blog.html">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-
     </section>
+</main>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 BMW Motors Concept. Student Project.</p>
-    </footer>
+<div id="site-footer"></div>
 
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
