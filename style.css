@@ -8,71 +8,75 @@
 }
 
 body {
-    background: #f4f9fc;
-    color: #263746;
+    background: #080d16;
+    color: white;
 }
 
 /* Navbar */
 
 header {
-    background: white;
-    padding: 20px 7%;
+    background: #050a12;
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 10px #00000012;
 }
 
 .logo {
-    color: #0784bd;
-    font-size: 30px;
+    color: #2196f3;
+    font-size: 35px;
+    font-weight: bold;
 }
 
 nav a {
+    color: white;
     text-decoration: none;
-    color: #263746;
-    margin-left: 18px;
+    margin-left: 20px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #0784bd;
+    color: #2196f3;
 }
 
-/* Hero */
+/* Home */
 
 .hero {
-    min-height: 80vh;
+    min-height: 90vh;
     display: flex;
     align-items: center;
-    padding: 70px 10%;
+    padding: 80px 10%;
 
     background:
-    linear-gradient(90deg,
-    rgba(0, 40, 70, 0.85),
-    rgba(0, 40, 70, 0.25)),
-    url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3")
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.3)
+    ),
+    url("https://images.unsplash.com/photo-1555215695-3004980ad54e")
     center/cover no-repeat;
 }
 
 .hero-content {
     max-width: 600px;
-    color: white;
 }
 
 .hero h3 {
-    color: #6ee7f9;
+    color: #2196f3;
     margin-bottom: 20px;
+    letter-spacing: 3px;
 }
 
 .hero h1 {
-    font-size: 50px;
+    font-size: 75px;
     margin-bottom: 20px;
 }
 
 .hero p {
+    font-size: 18px;
     line-height: 1.8;
     margin-bottom: 30px;
 }
@@ -80,139 +84,134 @@ nav a:hover {
 /* Button */
 
 .btn {
-    background: #0784bd;
-    color: white;
-    padding: 14px 25px;
-    border: none;
-    border-radius: 6px;
-    text-decoration: none;
-    cursor: pointer;
     display: inline-block;
-    font-size: 16px;
+    background: #1464b4;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    background: #05628e;
+    background: #2196f3;
 }
 
 /* Sections */
 
 section {
-    padding: 75px 8%;
+    padding: 80px 8%;
     text-align: center;
 }
 
 .heading {
-    color: #0784bd;
-    font-size: 35px;
-    margin-bottom: 40px;
+    color: #2196f3;
+    font-size: 38px;
+    margin-bottom: 45px;
 }
 
 /* About */
 
-.about-content {
+.about-text {
     max-width: 800px;
     margin: auto;
-    line-height: 2;
     font-size: 18px;
+    line-height: 2;
+    color: #cbd5e1;
 }
 
-/* Doctors */
+/* Car Cards */
 
-.cards {
+.car-container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 30px;
 }
 
-.card {
-    background: white;
-    width: 270px;
-    padding: 20px;
+.car-card {
+    background: #151f30;
+    width: 300px;
+    padding: 15px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px #00000012;
     transition: 0.3s;
 }
 
-.card:hover {
-    transform: translateY(-7px);
+.car-card:hover {
+    transform: translateY(-10px);
 }
 
-.card img {
+.car-card img {
     width: 100%;
-    height: 220px;
+    height: 190px;
     object-fit: cover;
+    border-radius: 8px;
+}
+
+.car-card h2 {
+    color: #2196f3;
+    margin: 20px 0 10px;
+}
+
+.car-card p {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Features */
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.feature {
+    background: #151f30;
+    padding: 35px;
+    width: 280px;
     border-radius: 10px;
+    border-bottom: 3px solid #2196f3;
 }
 
-.card h2 {
-    color: #0784bd;
-    margin: 15px 0 10px;
-}
-
-.card p {
-    margin: 8px;
-}
-
-/* Services */
-
-.service-card {
-    background: white;
-    width: 250px;
-    padding: 30px 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px #00000012;
-}
-
-.service-card h2 {
-    color: #0784bd;
+.feature h2 {
+    color: #2196f3;
     margin-bottom: 15px;
 }
 
-/* Appointment */
-
-#appointment {
-    background: #e5f4fb;
+.feature p {
+    line-height: 1.7;
 }
 
-form {
-    max-width: 550px;
-    margin: auto;
-    background: white;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #00000012;
+/* Gallery */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-form input,
-form select {
+.gallery-container img {
     width: 100%;
-    padding: 14px;
-    margin: 10px 0;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    font-size: 15px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
 }
 
-form button {
-    width: 100%;
-    margin-top: 15px;
-}
-
-#message {
-    margin-top: 15px;
-    color: #087b48;
-    font-weight: bold;
+.gallery-container img:hover {
+    transform: scale(1.04);
 }
 
 /* Contact */
 
 .contact-box {
-    background: white;
+    background: #151f30;
     max-width: 600px;
-    padding: 30px;
     margin: auto;
+    padding: 35px;
     border-radius: 10px;
     line-height: 2.5;
 }
@@ -220,10 +219,10 @@ form button {
 /* Footer */
 
 footer {
-    background: #12354c;
-    color: white;
-    text-align: center;
+    background: #050a12;
     padding: 25px;
+    text-align: center;
+    color: #2196f3;
 }
 
 /* Responsive */
@@ -239,7 +238,7 @@ footer {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
+        gap: 15px;
     }
 
     nav a {
@@ -247,11 +246,15 @@ footer {
     }
 
     .hero h1 {
-        font-size: 36px;
+        font-size: 48px;
     }
 
-    .card,
-    .service-card {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .car-card,
+    .feature {
         width: 100%;
     }
 }
